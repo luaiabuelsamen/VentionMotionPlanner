@@ -212,7 +212,7 @@ class UR5eMotionPlanner:
 
 # Usage example:
 if __name__ == "__main__":
-    xml_path = '/home/jetson3/ros2_ws/assets/ur5e/scene_ur5e_2f140_obj_gantry.xml'
+    xml_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../assets/ur5e/scene_ur5e_obj_gantry_suction.xml')
     robot_config_file = "ur5e.yml"
     world_config_file = "collision_table.yml"
     

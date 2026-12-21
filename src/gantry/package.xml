@@ -3,7 +3,7 @@
 <package format="3">
   <name>gantry</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>URDF and meshes for the UR5e linear gantry</description>
   <maintainer email="hacchu@todo.todo">hacchu</maintainer>
   <license>TODO: License declaration</license>
 

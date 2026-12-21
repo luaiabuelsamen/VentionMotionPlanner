@@ -3,7 +3,7 @@
 <package format="3">
   <name>motion_plan</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>Path planner node with RViz visualization</description>
   <maintainer email="jetson@todo.todo">jetson</maintainer>
   <license>TODO: License declaration</license>
 

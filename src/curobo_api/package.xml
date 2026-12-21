@@ -3,7 +3,7 @@
 <package format="3">
   <name>curobo_api</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>cuRobo motion planning service and demo launch file</description>
   <maintainer email="luai.abuelsamen@mail.mcgill.ca">jetson3</maintainer>
   <license>TODO: License declaration</license>
 

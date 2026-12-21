@@ -3,7 +3,7 @@
 <package format="3">
   <name>curobo_action</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>Action definitions (MoveJ, MoveL, PublishJoints) for the cuRobo planning service</description>
   <maintainer email="luai.abuelsamen@mail.mcgill.ca">jetson3</maintainer>
   <license>TODO: License declaration</license>
 
