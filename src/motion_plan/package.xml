@@ -5,7 +5,7 @@
   <version>0.0.0</version>
   <description>Path planner node with RViz visualization</description>
   <maintainer email="jetson@todo.todo">jetson</maintainer>
-  <license>TODO: License declaration</license>
+  <license>Apache-2.0</license>
 
   <depend>rclpy</depend>
   <depend>ament_cmake</depend>
